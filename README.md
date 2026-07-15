@@ -14,8 +14,6 @@ Traditional classroom monitoring relies entirely on manual observation, which is
 ## How is it used?
 The system integrates with standard classroom webcams or IP cameras. It processes the video stream locally to protect student privacy and displays aggregated data on a dashboard for educators and school administrators.
 
-![AI Class Monitoring System Concept](https://tinyurl.com/elementsofaicat)
-
 ## Data sources and AI methods
 The project utilizes non-invasive computer vision techniques to analyze student states without collecting permanent biometric profiles:
 * **Object Detection (YOLO / MobileNet):** Used to detect student presence, raised hands (indicating active participation), or phone usage (indicating distraction).
